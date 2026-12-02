@@ -7,58 +7,45 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
+  "project_panel": {
+    "dock": "left",
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
   "minimap": {
-    "show": "always"
+    "show": "always",
   },
   "edit_predictions": {
-    "provider": "none"
+    "provider": "none",
   },
   "disable_ai": true,
-  "theme": "One Dark",
+  "theme": "Ultimate Dark Neo",
   "telemetry": {
     "diagnostics": false,
-    "metrics": false
+    "metrics": false,
   },
   "collaboration_panel": {
-    "button": false
+    "button": false,
   },
   "buffer_font_features": {
-    "calt": false
+    "calt": false,
   },
   "buffer_font_family": "JetBrains Mono NL",
   "tabs": {
     "git_status": true,
-    "file_icons": true
+    "file_icons": true,
   },
   "file_types": {
-    "JavaScript": ["**/*.json5"]
+    "JavaScript": ["**/*.json5"],
   },
   "autosave": "on_focus_change",
   "languages": {
     "Python": {
-      "language_servers": ["pyright", "ruff"],
-      "formatter": [
-        {
-          "code_action": "source.organizeImports.ruff"
-        },
-        {
-          "language_server": {
-            "name": "ruff"
-          }
-        }
-      ]
-    }
-  },
-  "lsp": {
-    "pyright": {
-      "settings": {
-        "python": {
-          "pythonPath": ".venv/bin/python"
-        }
-      }
-    }
-  },
-  "auto_install_extensions": {
-    "ruff": true
+      "language_servers": ["ty", "!basedpyright"],
+    },
   },
 }

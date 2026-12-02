@@ -91,6 +91,6 @@ EOF
 alias ts-init="npm init -y && npm pkg set type=\"module\" && npm add -D typescript @types/node @tsconfig/strictest && npx tsc --init && mkdir src && echo 'console.log(\"Hello, world!\");' > src/index.ts"
 
 if type pnpm &> /dev/null; then
-    alias pts-init="pnpm init && pnpm add -D typescript @types/node @tsconfig/strictest && pnpm tsc --init && mkdir src && echo 'console.log(\"Hello, world!\");' >> src/index.ts"
+    alias pts-init="pnpm init && pnpm pkg set type=\"module\" && pnpm add -D typescript @types/node @tsconfig/strictest && pnpm tsc --init && mkdir src && echo 'console.log(\"Hello, world!\");' >> src/index.ts"
 fi
 
